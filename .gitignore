@@ -1,0 +1,23 @@
+# Build output
+build/
+bin/
+*.class
+
+# Test dependencies (downloaded by `make deps`)
+lib/
+
+# Saved game created when you play
+partida.txt
+
+# IDEs
+.metadata/
+.settings/
+.project
+.classpath
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
